@@ -3,7 +3,7 @@
 This page describes the general game rules of Mulatschak (also called Muli in this article).
 The general rules are always the same but some specifics can be modified.
 
-Some basic backgrounds can also be found here [Wiki](https://en.wikipedia.org/wiki/Mulatschak)
+Basic Backgrounds can also be found here [Wiki](https://en.wikipedia.org/wiki/Mulatschak) and is heavily referenced in this file. Although some alterations to these rules have been made.
 
 ## General
 * 4 Players
@@ -42,6 +42,7 @@ Declarer fails to achieve bid – 10 plus points
 Declarer fails to achieve Mulatschak – 10 plus points; rest earn 10 minus points
 If Hearts are trumps; all the above scores are doubled.
 
+You are starting with 21 points.
 Anyone with 5 points or fewer may not stay at home i.e. they must play the game. Anyone with 3 points or fewer may not exchange any cards.
 
 ### Unterm Hund (Underdog)
