@@ -1,9 +1,9 @@
 # Step-by-step guide
 ## Develop update und neuer Branch
-1. in Entwicklers development branch wechseln (`git checkout develop`)
-2. development branch updaten (`git pull`)
-3. development branch mit Team-Repo syncen (`git merge upstream/develop`)
-4. neuen feature branch anlegen (`git checkout -b feature/{Task-Id}_{Task-Name}`)
+1. in Entwicklers develop Branch wechseln (`git checkout develop`)
+2. develop Branch updaten (`git pull`)
+3. develop Branch mit Team-Repo syncen (`git merge upstream/develop`)
+4. neuen Feature-Branch anlegen (`git checkout -b feature/{Task-Id}_{Task-Name}`)
 
 ## Ping-Pong Pair-programming
 Phase 1: Dev1 erstellt Tests<br>
