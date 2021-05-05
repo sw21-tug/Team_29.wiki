@@ -29,11 +29,12 @@ Phase 3: Dev1 ergänzt oder passt Tests an, dazu zieht sich Dev1 die Änderungen
 Wenn nun Dev2 wieder die Änderungen von Dev1 ziehen möchte, braucht dieser lediglich `git merge gillsu/feature/{Task-Id}_{Task-Name})` ausführen, dafür muss der Remote und der Branch bereits existieren.
 
 ## Pull-Request anlegen
-1. In GitHub in Tab Pull-Request wechseln 
-2. Auf `New pull request` klicken 
-3. In base Repository das Haupt-Repository wählen
-4. In head Repository das zu mergende Repository wählen
-5. Kurze Beschreibung hinzufügen zu Pull-Request hinzufügen
-6. Mind. 1 Reviewer hinzufügen
-7. Mit Klick auf `Create pull request' fertigstellen
+1. Feature-Branch mit Team-Repo syncen (`git merge upstream/develop`)
+2. In GitHub in Tab Pull-Request wechseln 
+3. Auf `New pull request` klicken 
+4. In base Repository das Haupt-Repository wählen
+5. In head Repository das zu mergende Repository wählen
+6. Kurze Beschreibung hinzufügen zu Pull-Request hinzufügen
+7. Mind. 1 Reviewer hinzufügen
+8. Mit Klick auf `Create pull request' fertigstellen
 
